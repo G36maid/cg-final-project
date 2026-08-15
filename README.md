@@ -108,6 +108,11 @@
 
 ## 執行
 
+```sh
+git clone https://github.com/G36maid/cg-final-project.git
+cd cg-final-project
+```
+
 **必須從 repo 根目錄啟動**，讓所有子遊戲的相對路徑正確解析：
 
 ```sh

@@ -19,6 +19,11 @@
 
 ## 執行方式
 
+```sh
+git clone https://github.com/G36maid/cg-final-project.git
+cd cg-final-project
+```
+
 純 ES Modules，需透過 HTTP 伺服器載入 (`file://` 會被 CORS 擋下)。依 AGENTS.md 規範使用 `miniserve`：
 
 ```sh

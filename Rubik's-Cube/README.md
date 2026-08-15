@@ -15,6 +15,11 @@ A fully interactive 3D Rubik's Cube built with [OGL](https://github.com/oframe/o
 
 ## Run
 
+```bash
+git clone https://github.com/G36maid/cg-final-project.git
+cd cg-final-project
+```
+
 Requires an HTTP server (ES modules won't work over `file://`):
 
 ```bash

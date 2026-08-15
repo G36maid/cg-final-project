@@ -79,6 +79,11 @@ Meta-game 場景承擔電腦圖學期末 spec 的所有硬性圖學門檻；四�
 
 ### 本機執行
 
+```sh
+git clone https://github.com/G36maid/cg-final-project.git
+cd cg-final-project
+```
+
 從 repo 根目錄執行，讓 `/Theme-Park/` 這類子目錄路徑自動載入各自的 `index.html`：
 
 ```sh
